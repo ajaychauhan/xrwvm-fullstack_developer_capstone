@@ -1,0 +1,139 @@
+<html>
+<head>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    /* Brand accent only — everything else is Bootstrap */
+    .text-brand       { color: rgb(97, 64, 128); }
+    .bg-brand         { background-color: rgb(97, 64, 128); color: #fff; }
+    .btn-brand        { background-color: rgb(97, 64, 128); color: #fff; border: none; }
+    .btn-brand:hover  { background-color: rgb(77, 49, 105); color: #fff; }
+    .form-control:focus {
+      border-color: rgb(97, 64, 128);
+      box-shadow: 0 0 0 0.2rem rgba(97, 64, 128, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+<!-- ── Navbar (unchanged) ── -->
+<nav class="navbar navbar-expand-lg navbar-light" style="background-color: darkturquoise; height: 1in;">
+  <div class="container-fluid">
+    <h2 style="padding-right: 5%;">Dealerships</h2>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarText" aria-controls="navbarText"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" style="font-size: larger;" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" style="font-size: larger;" href="/about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Page title ── -->
+<div class="bg-brand text-center py-2 mt-3 rounded mx-4" style="font-size: 1.35rem;">
+  Contact Us
+</div>
+
+<!-- ── Main content ── -->
+<div class="container-fluid mt-3 px-4">
+  <div class="row g-4 justify-content-center">
+
+    <!-- LEFT: Contact Form -->
+    <div class="col-lg-7 col-md-12">
+      <div class="card shadow-sm h-100">
+        <div class="card-body p-4">
+          <form method="POST" action="#">
+
+            <div class="mb-3">
+              <label for="name" class="form-label text-brand fw-semibold">Full Name *</label>
+              <input type="text" class="form-control" id="name" name="name"
+                     placeholder="John Doe" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label text-brand fw-semibold">Email Address *</label>
+              <input type="email" class="form-control" id="email" name="email"
+                     placeholder="john@example.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label text-brand fw-semibold">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" name="phone"
+                     placeholder="(555) 123-4567">
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label text-brand fw-semibold">Subject *</label>
+              <select class="form-select" id="subject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="customer_service">Customer Service</option>
+                <option value="advertising">National Advertising</option>
+                <option value="public_relations">Public Relations</option>
+                <option value="dealer_inquiry">Dealer Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label text-brand fw-semibold">Message *</label>
+              <textarea class="form-control" id="message" name="message"
+                        rows="4" placeholder="How can we help you?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-brand btn-lg px-4 mt-2">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Contact Info -->
+    <div class="col-lg-5 col-md-12">
+      <div class="card shadow-sm h-100">
+        <div class="card-header bg-brand fw-bold text-center" style="font-size: 1.1rem;">
+          Reach Us Directly
+        </div>
+        <div class="card-body p-4">
+
+          <div class="mb-4">
+            <h6 class="text-brand fw-bold mb-1">Contact Customer Service</h6>
+            <p class="mb-0"><a href="mailto:support@bestcars.com" class="text-brand text-decoration-none fw-semibold">support@bestcars.com</a></p>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="text-brand fw-bold mb-1">National Advertising Team</h6>
+            <p class="mb-0"><a href="mailto:NationalSales@bestcars.com" class="text-brand text-decoration-none fw-semibold">NationalSales@bestcars.com</a></p>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="text-brand fw-bold mb-1">Public Relations Team</h6>
+            <p class="mb-0"><a href="mailto:PR@bestcars.com" class="text-brand text-decoration-none fw-semibold">PR@bestcars.com</a></p>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="text-brand fw-bold mb-1">BestCars Offices</h6>
+            <p class="mb-0">📞 312-611-1111</p>
+          </div>
+
+          <div class="mb-0">
+            <h6 class="text-brand fw-bold mb-1">Become a Dealer</h6>
+            <p class="mb-0"><a href="https://growwithbestcars.com" target="_blank" class="text-brand text-decoration-none fw-semibold">Visit growwithbestcars.com</a></p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /row -->
+</div><!-- /container-fluid -->
+
+
+</body>
+</html>
